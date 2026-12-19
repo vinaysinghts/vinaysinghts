@@ -2,15 +2,11 @@
 
 **Senior engineer in storage, backup and data protection.** 13+ years making
 distributed storage reliable at VMware (vSAN) and Commvault, and now building
-storage systems from scratch in Go.
+storage systems from scratch in Go as part of my learnings.
 
-- **VMware by Broadcom, vSAN** (2022 to present): Senior Member of Technical
-  Staff on the vSAN Functional Verification team.
-- **Commvault** (before 2022): Lead Engineer (SDET). Led a team of three on
-  deduplication, HyperScale backup, encryption, retention and disaster
-  recovery; validated that dedup survived DR and that retention deleted aged
-  data without losing anything.
-- Root-causes customer issues by reading C++ product code end to end.
+- **VMware by Broadcom, vSAN** (present): Senior Member of Technical
+  Staff - work on vSAN, licensing, tools.
+- **Commvault** (before 2022): Lead Engineer - Work enterprise backups, deduplication.
 
 ---
 
