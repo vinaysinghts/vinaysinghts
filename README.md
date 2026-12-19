@@ -1,12 +1,8 @@
 ## Vinayaka Singh
 
-**Senior engineer in storage, backup and data protection.** 13+ years making
+**Senior/Lead engineer in storage, backup and data protection.** 13+ years making
 distributed storage reliable at VMware (vSAN) and Commvault, and now building
-storage systems from scratch in Go as part of my learnings.
-
-- **VMware by Broadcom, vSAN** (present): Senior Member of Technical
-  Staff - work on vSAN, licensing, tools.
-- **Commvault** (before 2022): Lead Engineer - Work enterprise backups, deduplication.
+storage systems from scratch in Go as part of my learning.
 
 ---
 
